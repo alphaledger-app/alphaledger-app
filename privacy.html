@@ -1297,7 +1297,7 @@ textarea.field {
           AlphaLedger ("the App") is developed and maintained by <strong>Ankit Shivhare</strong>. AlphaLedger is designed as an offline-first personal trading journal and position-size calculator.
         </p>
         <p>
-          <strong>We do not operate proprietary backend servers to collect, store, mine, or sell your trading journals or personal data.</strong> You can use the App completely offline in Guest Mode without creating an online account.
+          <strong>We do not operate proprietary backend servers to collect, store, mine, or sell your trading journals or personal data.</strong> You can use the App completely offline in Guest Mode without creating an online account. When you enable optional cloud backup, AlphaLedger uses <strong>your own Google Drive</strong> exclusively to back up and restore your journals and screenshots.
         </p>
       </section>
 
@@ -1317,11 +1317,11 @@ textarea.field {
 
       <section id="google-drive" class="doc-section">
         <h2>3. Optional Google Sign-In &amp; Google Drive Backups</h2>
-        <p>Signing in with Google is <strong>completely optional</strong>. If you choose to connect your Google Account for cloud backup and multi-device restore:</p>
+        <p>Signing in with Google is <strong>completely optional</strong>. If you connect your Google Account, AlphaLedger will use <strong>your own Google Drive</strong> strictly to back up and restore your trading data:</p>
         <ul>
           <li><strong>Google Profile Information:</strong> AlphaLedger receives your Google email address, display name, and profile photo URL solely to display your signed-in status inside Profile &amp; Settings and associate backups with your account.</li>
-          <li><strong>Google Drive <span class="mono">appDataFolder</span> Scope:</strong> AlphaLedger requests only the restricted <span class="mono">https://www.googleapis.com/auth/drive.appdata</span> scope. This scope grants access <em>exclusively</em> to a hidden, app-specific folder inside your own Google Drive—AlphaLedger cannot see, read, modify, or delete any of your personal Google Drive documents, photos, or folders.</li>
-          <li><strong>What Is Backed Up:</strong> When you trigger a manual or 24-hour automatic backup, AlphaLedger uploads encrypted/archived JSON &amp; ZIP snapshots containing your ledgers, trades, cashflows, rules, templates, non-sensitive preferences, and attached trade screenshots directly to your Drive <span class="mono">appDataFolder</span>. Saved credentials in <em>Password Keeper</em> are never uploaded.</li>
+          <li><strong>Backup &amp; Restore in Your Own Google Drive (<span class="mono">appDataFolder</span>):</strong> AlphaLedger requests only the restricted <span class="mono">https://www.googleapis.com/auth/drive.appdata</span> scope. This lets the App back up and restore your data inside a hidden, app-specific folder within your own Google Drive—AlphaLedger cannot see, read, modify, or delete any of your personal Google Drive documents, photos, or folders.</li>
+          <li><strong>What Is Backed Up:</strong> When you trigger a manual backup, 24-hour automatic backup, or cloud restore, AlphaLedger transfers archived JSON &amp; ZIP snapshots containing your ledgers, trades, cashflows, rules, templates, non-sensitive preferences, and attached trade screenshots directly between your device and your own Google Drive <span class="mono">appDataFolder</span>. Saved credentials in <em>Password Keeper</em> are never uploaded.</li>
         </ul>
         <p>
           <strong>Google API Services User Data Policy:</strong> AlphaLedger's use and transfer of information received from Google APIs strictly adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements. Google user data is never used for advertising, profiling, or transferred to third parties.
